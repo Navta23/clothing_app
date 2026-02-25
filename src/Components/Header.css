@@ -1,0 +1,30 @@
+.header{
+    background-image: url("./slider-bg.jpg");
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.header-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    gap: 30px;
+    top:30%;
+    left:5%;
+}
+.header-text h1{
+    font-size: 5vw;
+    font-weight: 900;
+    color: #ca6576;
+}
+.header-text h2,h3{
+    font-size: 4vw;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
